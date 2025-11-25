@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juan Luis Ortigosa Toledo - CV</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #3498db;
+            --accent: #e74c3c;
+            --light: #ecf0f1;
+            --dark: #34495e;
+            --gray: #95a5a6;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            color: #333;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+        }
+        
+        .container {
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 20px auto;
+            background: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            display: flex;
+            flex-direction: column;
+        }
+        
+        header {
+            background: var(--primary);
+            color: white;
+            padding: 30px 40px;
+        }
+        
+        .name {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+        
+        .title {
+            font-size: 20px;
+            font-weight: 300;
+            color: var(--light);
+            margin-bottom: 15px;
+        }
+        
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 10px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        main {
+            flex: 1;
+            padding: 30px 40px;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+        
+        section {
+            margin-bottom: 10px;
+        }
+        
+        h2 {
+            color: var(--primary);
+            font-size: 20px;
+            border-bottom: 2px solid var(--secondary);
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .profile p {
+            text-align: justify;
+        }
+        
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+        
+        .skill-category h3 {
+            color: var(--dark);
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+        
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        
+        .skill-tag {
+            background: var(--light);
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 14px;
+        }
+        
+        .experience-item, .education-item {
+            margin-bottom: 20px;
+        }
+        
+        .exp-header, .edu-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+        }
+        
+        .company, .degree {
+            font-weight: 600;
+            color: var(--dark);
+        }
+        
+        .date {
+            color: var(--gray);
+            font-style: italic;
+        }
+        
+        .position, .institution {
+            font-weight: 500;
+            color: var(--secondary);
+            margin-bottom: 5px;
+        }
+        
+        .competencies {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        
+        .competency {
+            background: var(--light);
+            padding: 8px 15px;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+        
+        .other-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        
+        .info-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        footer {
+            background: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+        }
+        
+        @media print {
+            body {
+                background: white;
+            }
+            .container {
+                box-shadow: none;
+                margin: 0;
+                max-width: 100%;
+            }
+        }
+        
+        .diving-certifications {
+            margin-top: 10px;
+        }
+        
+        .certification-list {
+            list-style-type: none;
+            padding-left: 15px;
+        }
+        
+        .certification-list li {
+            margin-bottom: 5px;
+            position: relative;
+        }
+        
+        .certification-list li:before {
+            content: "•";
+            color: var(--secondary);
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+            margin-left: -1em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="name">Juan Luis Ortigosa Toledo</h1>
+            <div class="title">Diseñador Web y Maquetador Front-End</div>
+            <div class="contact-info">
+                <div class="contact-item">📞 665 546 966</div>
+                <div class="contact-item">📧 ortigosajl@gmail.com</div>
+                <div class="contact-item">🎨 https://github.com/Juanolo78/juanolo78.github.io</div>
+                <div class="contact-item">📍 Madrid, España</div>
+            </div>
+        </header>
+        
+        <main>
+            <section class="profile">
+                <h2>Perfil Profesional</h2>
+                <p>Diseñador Web y Maquetador Front-End con formación oficial en Confección y Publicación de Páginas Web y sólida experiencia previa en diseño técnico, delineación y creación de espacios. Domino HTML, CSS, JavaScript y Bootstrap, complementado con conocimientos de UX/UI, diseño gráfico y herramientas de edición digital.</p>
+                <p>Aporto una mezcla única de precisión técnica, creatividad visual y capacidad de resolución de problemas, desarrollada tras más de 10 años trabajando en entornos de diseño (planos, cocinas, maquetación y proyectos personalizados).</p>
+                <p>Busco una oportunidad en diseño web o front-end donde seguir creciendo, aportar dedicación y trabajar en equipos creativos.</p>
+            </section>
+            
+            <section class="skills">
+                <h2>Habilidades Técnicas</h2>
+                <div class="skills-container">
+                    <div class="skill-category">
+                        <h3>Desarrollo Web</h3>
+                        <div class="skill-list">
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">Bootstrap</span>
+                            <span class="skill-tag">Git / GitHub</span>
+                            <span class="skill-tag">VS Code</span>
+                            <span class="skill-tag">Diseño Responsive</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3>Diseño y Maquetación</h3>
+                        <div class="skill-list">
+                            <span class="skill-tag">Photoshop</span>
+                            <span class="skill-tag">Gimp</span>
+                            <span class="skill-tag">Canva</span>
+                            <span class="skill-tag">AutoCAD</span>
+                            <span class="skill-tag">BricsCAD</span>
+                            <span class="skill-tag">Diseño de Espacios</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3>Otras Herramientas</h3>
+                        <div class="skill-list">
+                            <span class="skill-tag">FileZilla (FTP)</span>
+                            <span class="skill-tag">SAP LearnHub</span>
+                            <span class="skill-tag">Microsoft Office</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="experience">
+                <h2>Experiencia Profesional</h2>
+                
+                <div class="experience-item">
+                    <div class="exp-header">
+                        <div class="company">Antalia, Alcobendas</div>
+                        <div class="date">2024</div>
+                    </div>
+                    <div class="position">Diseñador de Cocinas</div>
+                    <ul>
+                        <li>Diseño, representación y propuesta de espacios funcionales</li>
+                        <li>Trabajo con catálogos, materiales y soluciones de diseño</li>
+                    </ul>
+                </div>
+                
+                <div class="experience-item">
+                    <div class="exp-header">
+                        <div class="company">Freelance</div>
+                        <div class="date">2024</div>
+                    </div>
+                    <div class="position">Diseñador de Cocinas</div>
+                    <ul>
+                        <li>Realización de proyectos personalizados para particulares</li>
+                        <li>Diseño 3D, distribución de espacios y resolución de necesidades técnicas</li>
+                    </ul>
+                </div>
+                
+                <div class="experience-item">
+                    <div class="exp-header">
+                        <div class="company">Europea del Hogar</div>
+                        <div class="date">2023</div>
+                    </div>
+                    <div class="position">Diseñador de Cocinas y Espacios</div>
+                    <ul>
+                        <li>Diseño de cocinas completas y proyectos personalizados</li>
+                        <li>Asesoramiento técnico y estético a clientes</li>
+                        <li>Interpretación de planos y representación gráfica</li>
+                    </ul>
+                </div>
+                
+                <div class="experience-item">
+                    <div class="exp-header">
+                        <div class="company">Colegio Humanitas Torrejón</div>
+                        <div class="date">2012 - 2017</div>
+                    </div>
+                    <div class="position">Monitor de Natación</div>
+                    <ul>
+                        <li>Desarrollo de actividades formativas</li>
+                        <li>Gestión de grupos y planificación de sesiones</li>
+                    </ul>
+                </div>
+                
+                <div class="experience-item">
+                    <div class="exp-header">
+                        <div class="company">Ayto. San Agustín de Guadalix</div>
+                        <div class="date">2012</div>
+                    </div>
+                    <div class="position">Monitor de Natación</div>
+                    <ul>
+                        <li>Desarrollo de actividades formativas</li>
+                    </ul>
+                </div>
+                
+                <div class="experience-item">
+                    <div class="exp-header">
+                        <div class="company">NB35 S.L., TECMED, VERTRESA, ASCADM AAD</div>
+                        <div class="date">2002 - 2010</div>
+                    </div>
+                    <div class="position">Delineante y Diseñador Técnico</div>
+                    <ul>
+                        <li>Elaboración de planos de estructura</li>
+                        <li>Uso de AutoCAD y BricsCAD</li>
+                        <li>Soporte técnico Autodesk</li>
+                    </ul>
+                </div>
+            </section>
+            
+            <section class="education">
+                <h2>Formación</h2>
+                
+                <div class="education-item">
+                    <div class="edu-header">
+                        <div class="degree">Certificado Profesional Confección y Publicación de Páginas Web (IFCD0110)</div>
+                        <div class="date">2025</div>
+                    </div>
+                    <div class="institution">Comunidad de Madrid</div>
+                </div>
+                
+                <div class="education-item">
+                    <div class="edu-header">
+                        <div class="degree">Soft Skills y Design Thinking</div>
+                        <div class="date"></div>
+                    </div>
+                    <div class="institution">Experis</div>
+                </div>
+                
+                <div class="education-item">
+                    <div class="edu-header">
+                        <div class="degree">Formación en ecosistema SAP</div>
+                        <div class="date"></div>
+                    </div>
+                    <div class="institution">SAP LearnHub</div>
+                </div>
+                
+                <div class="education-item">
+                    <div class="edu-header">
+                        <div class="degree">Estancia formativa en Malta</div>
+                        <div class="date">2010 - 2012</div>
+                    </div>
+                    <div class="institution">Inmersión lingüística y formación en buceo</div>
+                    <div class="diving-certifications">
+                        <ul class="certification-list">
+                            <li>Open Water Diver</li>
+                            <li>Advanced Open Water Diver</li>
+                            <li>Rescue Diver</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="education-item">
+                    <div class="edu-header">
+                        <div class="degree">F.P. I Administrativo</div>
+                        <div class="date"></div>
+                    </div>
+                </div>
+                
+                <div class="education-item">
+                    <div class="edu-header">
+                        <div class="degree">F.P. I Imagen y Sonido</div>
+                        <div class="date"></div>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="competencies-section">
+                <h2>Competencias Personales</h2>
+                <div class="competencies">
+                    <span class="competency">Creatividad y capacidad de diseño</span>
+                    <span class="competency">Atención al detalle</span>
+                    <span class="competency">Trabajo en equipo</span>
+                    <span class="competency">Organización y responsabilidad</span>
+                    <span class="competency">Comunicación clara</span>
+                    <span class="competency">Capacidad para aprender rápido</span>
+                </div>
+            </section>
+            
+            <section class="other">
+                <h2>Otros Datos</h2>
+                <div class="other-info">
+                    <div class="info-item">🗣️ Inglés intermedio</div>
+                    <div class="info-item">🚗 Carnet de conducir B</div>
+                    <div class="info-item">✅ Disponibilidad inmediata</div>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            CV actualizado - 2025
+        </footer>
+    </div>
+</body>
+</html>
